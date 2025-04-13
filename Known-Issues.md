@@ -16,4 +16,4 @@
 | Incorrect texture layout on bats in 23w43a+ | ✅ |
 | Incorrect texture layout on magma cubes in 24w44a+ | |
 | Z-fighting on various round elements in Vanilla Edition | |
-| Using Fresh Animations + Brickcraft makes mooshroom not use Brickcraft mushroom models | Issue with FA |
+| Using Fresh Animations + Brickcraft makes mooshroom not use Brickcraft mushroom models | ❌ Issue with FA |
