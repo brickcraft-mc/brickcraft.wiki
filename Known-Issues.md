@@ -1,19 +1,20 @@
-Below are some known issues with Brickcraft:
-
-* "Resource Reload Failure" in newer versions (core shaders issue)
-* Missing textures for stone tools
-* Missing textures for orange elements on warped fungi
-* Missing particle textures for pumpkins
-* Missing textures on bottom outline of noteblock
-* Missing textures on mossy cobblestone wall item
-* Warped Nylium uses the wrong color on the bottom
-* Pumpkin blur is solid black
-* Z-fighting on stone in Extreme Edition (dark flickering lines)
-* Candle flames render solid without shaders
-* Various texture layout issues on mobs:
-* Incorrect rotated textures on wolves
-* slight shifts on turtles, sheep, dolphins, cows, mooshrooms
-* incorrect layouts on bats in 23w43a+ and magma cubes in 24w44a+
-* Using Fresh Animations + Brickcraft makes mooshroom not use Brickcraft mushroom models
-* Z-fighting on various round elements in Vanilla Edition
-* Stonecutter faces 90 degrees off from the default model
+| Issue | Fixed in Upcoming Version |
+|--|:--:|
+| "Resource Reload Failure" in newer versions (core shaders issue) | ✅ |
+| Missing textures for stone tools | ✅ |
+| Missing textures for orange elements on warped fungi | ✅ |
+| Missing particle textures for pumpkins | ✅ |
+| Missing textures on bottom outline of noteblock | ✅ |
+| Missing textures on mossy cobblestone wall item | ✅ |
+| Warped Nylium uses the wrong color on the bottom | ✅ |
+| Pumpkin blur is solid black | ✅ |
+| Z-fighting on stone in Extreme Edition (dark flickering lines) | ✅ |
+| Candle flames render solid without shaders | ✅ |
+| Various texture layout issues on mobs: | |
+| Incorrect rotated textures on wolves | ✅ |
+| slight shifts on turtles, sheep, dolphins, cows, mooshrooms | ✅ |
+| incorrect layouts on bats in 23w43a+ | ✅ |
+| magma cubes in 24w44a+ | |
+| Using Fresh Animations + Brickcraft makes mooshroom not use Brickcraft mushroom models | |
+| Z-fighting on various round elements in Vanilla Edition | |
+| Stonecutter faces 90 degrees off from the default model | ✅ |
