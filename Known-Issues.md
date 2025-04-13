@@ -1,6 +1,6 @@
 | Issue | Fixed in Upcoming Version | Fix Method |
 |--|:--:|--|
-| "Resource Reload Failure" in newer versions | ✅ | Removed core shaders |
+| "Resource Reload Failure" in newer versions | ✅ | Removed core shader files |
 | Missing textures for stone tools | ✅ | Added back plastic06 texture |
 | Missing textures for orange elements on warped fungi | ✅ | Added back plastic36 texture |
 | Missing particle textures for pumpkins | ✅ | model fix |
