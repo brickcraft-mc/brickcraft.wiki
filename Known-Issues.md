@@ -10,11 +10,10 @@
 | Pumpkin blur is solid black | ✅ |
 | Z-fighting on stone in Extreme Edition (dark flickering lines) | ✅ |
 | Candle flames render solid without shaders | ✅ |
-| Various texture layout issues on mobs: | |
 | Incorrect rotated textures on wolves | ✅ |
-| slight shifts on turtles, sheep, dolphins, cows, mooshrooms | ✅ |
-| incorrect layouts on bats in 23w43a+ | ✅ |
-| magma cubes in 24w44a+ | |
+| Slightly shifted textures on turtles, sheep, dolphins, cows, mooshrooms | ✅ |
+| Incorrect texture layout on bats in 23w43a+ | ✅ |
+| Incorrect texture layout on magma cubes in 24w44a+ | |
 | Using Fresh Animations + Brickcraft makes mooshroom not use Brickcraft mushroom models | |
 | Z-fighting on various round elements in Vanilla Edition | |
 | Stonecutter faces 90 degrees off from the default model | ✅ |
