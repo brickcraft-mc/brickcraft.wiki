@@ -8,6 +8,7 @@
 | Missing textures on mossy cobblestone wall item | ✅ |
 | Warped Nylium uses the wrong color on the bottom | ✅ |
 | Pumpkin blur is solid black | ✅ |
+| Stonecutter faces 90 degrees off from the default model | ✅ |
 | Z-fighting on stone in Extreme Edition (dark flickering lines) | ✅ |
 | Candle flames render solid without shaders | ✅ |
 | Incorrect rotated textures on wolves | ✅ |
@@ -16,4 +17,3 @@
 | Incorrect texture layout on magma cubes in 24w44a+ | |
 | Using Fresh Animations + Brickcraft makes mooshroom not use Brickcraft mushroom models | |
 | Z-fighting on various round elements in Vanilla Edition | |
-| Stonecutter faces 90 degrees off from the default model | ✅ |
