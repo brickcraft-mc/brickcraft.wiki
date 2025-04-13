@@ -1,4 +1,4 @@
-| Issue | Fixed in Upcoming Version | Fix Method
+| Issue | Fixed in Upcoming Version |
 |--|:--:|
 | "Resource Reload Failure" in newer versions (core shaders issue) | ✅ |
 | Missing textures for stone tools | ✅ |
