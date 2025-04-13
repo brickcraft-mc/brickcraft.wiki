@@ -15,5 +15,5 @@
 | Slightly shifted textures on turtles, sheep, dolphins, cows, mooshrooms | ✅ |
 | Incorrect texture layout on bats in 23w43a+ | ✅ |
 | Incorrect texture layout on magma cubes in 24w44a+ | |
-| Using Fresh Animations + Brickcraft makes mooshroom not use Brickcraft mushroom models | |
+| Using Fresh Animations + Brickcraft makes mooshroom not use Brickcraft mushroom models | Issue with FA |
 | Z-fighting on various round elements in Vanilla Edition | |
