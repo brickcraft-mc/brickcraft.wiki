@@ -110,7 +110,7 @@ To ensure Brickcraft looks as intended, it should be placed at the top of the re
 Because Brickcraft only uses 3D Models to achieve its look, it can lag quite a lot at medium to higher render distances. Try setting your render distance between two and six chunks.
 
 > [!WARNING] 
-> Check out the [Instructions](/instructions.html) page for additional tips!
+> Check out the [Instructions](https://brickcraft.de/instructions/) page for additional tips!
 
 ### I'm keep getting a "Resource reload failed" error
 
