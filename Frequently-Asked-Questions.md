@@ -1,5 +1,3 @@
-# Support
-
 > [!NOTE]
 > Can't find what you're looking for?<br>Join our [Discord](https://Discord.gg/uBhFaBG) server for help!
 
