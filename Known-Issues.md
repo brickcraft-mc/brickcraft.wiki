@@ -14,7 +14,7 @@
 | Slightly shifted textures on turtles, sheep, dolphins, cows, mooshrooms | ✅ | texture fix |
 | Incorrect texture layout on bats in 23w43a+ | ✅ | texture fix |
 | Incorrect texture layout on magma cubes in 24w44a+ | | texture fix |
-| Stonecutter faces 90 degrees off from the default model | | blockstates fix |
+| Stonecutter faces 90 degrees off from the default model | | model fix |
 | Z-fighting on various round elements in Vanilla Edition | | model fix |
 | Compasses only use their model half the time in 1.21.4+ | | item definition file fix |
 | Using Fresh Animations + Brickcraft makes mooshroom not use Brickcraft mushroom models | ❌ Issue with FA | CEM model fix |
