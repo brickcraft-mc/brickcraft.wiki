@@ -16,4 +16,5 @@
 | Incorrect texture layout on bats in 23w43a+ | ✅ |
 | Incorrect texture layout on magma cubes in 24w44a+ | |
 | Z-fighting on various round elements in Vanilla Edition | |
+| Compasses only use their model half the time in 1.21.4+ (easy fix using item definition files) | |
 | Using Fresh Animations + Brickcraft makes mooshroom not use Brickcraft mushroom models | ❌ Issue with FA |
