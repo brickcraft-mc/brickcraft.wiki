@@ -3,6 +3,9 @@
 > [!NOTE]
 > Can't find what you're looking for?<br>Join our [Discord](https://Discord.gg/uBhFaBG) server for help!
 
+> [!IMPORTANT]
+> Brickcraft does not support Bedrock Edition.
+
 ## Installation
 
 ### How do I install Brickcraft?
@@ -39,7 +42,7 @@ Everything beyond that requires a pledge on [Patreon](https://patreon.com), or a
 
 ### Why do better versions cost money?
 
-A resource pack takes an incredibly amount of work, especially at 1024x texture resolution with PBR materials.
+A resource pack takes an incredibly amount of work, especially at 256x texture resolution with PBR materials.
 Hundreds of hours have been spent developing Brickcraft.
 
 ### I'm a new Patron but the download page sends me back to the Patreon subscription page
@@ -71,9 +74,9 @@ There are no set minimum requirements for Brickcraft, since it depends on your s
 
 | Tier    | CPU    | RAM  | Graphics Card         | Minecraft Version |
 | ------- | ------ | ---- | --------------------- | ----------------- |
-| Vanilla | 4-core | 4GB  | DirectX 11 compatible | 1.16+             |
-| Premium | 6-core | 8GB  | RTX 2070              | 1.16+             |
-| Extreme | 6-core | 16GB | RTX 3070              | 1.16+             |
+| Vanilla | 4-core | 4GB  | DirectX 11 compatible | Java 1.16+        |
+| Premium | 6-core | 8GB  | RTX 2070              | Java 1.16+        |
+| Extreme | 6-core | 16GB | RTX 3070              | Java 1.16+        |
 
 ### Is Brickcraft playable on Bedrock Edition?
 
