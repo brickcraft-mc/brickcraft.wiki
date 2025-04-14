@@ -16,5 +16,6 @@
 | Incorrect texture layout on magma cubes in 24w44a+ | | texture |
 | Stonecutter faces 90 degrees off from the default model | | model |
 | Z-fighting on various round elements in Vanilla Edition | | model |
+| Z-fighting on vines with shaders (noticeable with PBR) | | model |
 | Compasses only use their model half the time in 1.21.4+ | | item definition file |
 | Using Fresh Animations + Brickcraft makes mooshroom not use Brickcraft mushroom models | ❌ Issue with FA | CEM model |
