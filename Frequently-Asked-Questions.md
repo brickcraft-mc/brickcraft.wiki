@@ -64,6 +64,10 @@ Every update and changelog is posted live on the [Discord](https://Discord.gg/uB
 
 A timeline currently cannot be accurately given, however progress is posted somewhat regularly in the [Discord](https://Discord.gg/uBhFaBG) server.
 
+### Is Brickcraft up-to-date with Minecraft?
+
+As of this writing, no. Brickcraft is not "complete" on any version of Minecraft. 
+
 ## Features & Compatibility
 
 ### What are the minimum requirements?
