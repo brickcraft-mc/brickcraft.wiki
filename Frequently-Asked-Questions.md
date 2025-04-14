@@ -93,14 +93,14 @@ Brickcraft currently only supports vanilla Minecraft blocks and items.
 
 Yes! Brickcraft is fully compatible with most popular shader packs. Some recommended options include:
 
--   BSL Shaders
--   Complementary Shaders
--   SEUS Renewed
--   Kappa Shader
+-   [BSL Shaders](https://modrinth.com/shader/bsl-shaders)
+-   [Complementary Shaders](https://modrinth.com/shader/complementary-reimagined)
+-   [SEUS Renewed](https://www.sonicether.com/seus/)
+-   [Kappa Shader](https://modrinth.com/shader/kappa-shader)
 
 ### Will Brickcraft affect my FPS?
 
-Brickcraft is optimized for performance, but as with any high-quality resource pack, you may notice some FPS impact depending on your hardware.
+Witch Brickcraft, as with any high-quality resource pack, you may notice some FPS impact depending on your hardware. Brickcraft adds a lot of model detail to a lot of blocks.
 
 ### Is Brickcraft compatible with other resource packs?
 
