@@ -82,7 +82,10 @@ There are no set minimum requirements for Brickcraft, since it depends on your s
 
 ### Is Brickcraft playable on Bedrock Edition?
 
-No, Brickcraft only works for Minecraft Java Edition.
+No, Brickcraft only works for Minecraft Java Edition. Bedrovck edition does not support the block model modifications that Brickcraft makes.
+
+### Does Brickcraft require mods?
+
 It does not require any mods in order to work properly. But with Optifine or Sodium installed alongside a proper shader, it will look a lot better.
 
 ### Does Brickcraft support modded blocks?
