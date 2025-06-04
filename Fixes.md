@@ -14,9 +14,10 @@ The below page will list out and describe fixes for changes that can be applied 
 4. Re-zip the pack (optional)
 5. Reload resource packs with `F3 + T` or select the unzipped version you created
 
-| Base | Normal | Specular | 
-|--|--|--|
-| <img width=256 src="https://github.com/user-attachments/assets/82c00771-85f7-4cc8-86d9-f390eea5a652"> | <img width=256 src="https://github.com/user-attachments/assets/d9f3ccf9-1f45-4f50-ace5-c86068e2c7d3"> | <img width=256 src="https://github.com/user-attachments/assets/9b116c1b-fcec-4aad-b41b-3a2867243297"> |
+| Base | Normal | Specular |
+| ---- | ------ | -------- |
+| `plastic05.png` | `plastic05_n.png` | `plastic05_s.png` |
+| <a href="https://raw.githubusercontent.com/brickcraft-mc/brickcraft/refs/heads/files/images/plastic05.png" target="_blank" rel="noopener noreferrer"><img width=256 src="https://raw.githubusercontent.com/brickcraft-mc/brickcraft/refs/heads/files/images/plastic05.png"></a> | <a href="https://raw.githubusercontent.com/brickcraft-mc/brickcraft/refs/heads/files/images/plastic05_n.png" target="_blank" rel="noopener noreferrer"><img width=256 src="https://raw.githubusercontent.com/brickcraft-mc/brickcraft/refs/heads/files/images/plastic05_n.png"></a> | <a href="https://raw.githubusercontent.com/brickcraft-mc/brickcraft/refs/heads/files/images/plastic05_s.png" target="_blank" rel="noopener noreferrer"><img width=256 src="https://raw.githubusercontent.com/brickcraft-mc/brickcraft/refs/heads/files/images/plastic05_s.png"></a> |
 
 ## "Resource Reload Failed" error
 1. Unzip the pack
