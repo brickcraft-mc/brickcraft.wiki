@@ -82,7 +82,7 @@ There are no set minimum requirements for Brickcraft, since it depends on your s
 
 ### Is Brickcraft playable on Bedrock Edition?
 
-No, Brickcraft only works for Minecraft Java Edition. Bedrovck edition does not support the block model modifications that Brickcraft makes.
+No, Brickcraft only works for Minecraft Java Edition. Bedrock edition does not support the block model modifications that Brickcraft makes.
 
 ### Does Brickcraft require mods?
 
@@ -103,7 +103,7 @@ Yes! Brickcraft is fully compatible with most popular shader packs. Some recomme
 
 ### Will Brickcraft affect my FPS?
 
-Witch Brickcraft, as with any high-quality resource pack, you may notice some FPS impact depending on your hardware. Brickcraft adds a lot of model detail to a lot of blocks.
+With Brickcraft, as with any high-quality resource pack, you may notice some FPS impact depending on your hardware. Brickcraft adds a lot of model detail to a lot of blocks.
 
 ### Is Brickcraft compatible with other resource packs?
 
