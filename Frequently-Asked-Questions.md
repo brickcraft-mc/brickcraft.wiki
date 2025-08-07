@@ -58,7 +58,7 @@ Try verifying your email address on [Patreon](https://patreon.com). If that doen
 
 ### Where can I follow this project?
 
-Every update and changelog is posted live on the [Discord](https://Discord.gg/uBhFaBG) server.
+Updates are posted periodically on the [Discord](https://Discord.gg/uBhFaBG) server.
 
 ### How often do you post updates to Brickcraft?
 
