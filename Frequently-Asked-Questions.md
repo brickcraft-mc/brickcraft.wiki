@@ -121,9 +121,4 @@ Because Brickcraft only uses 3D Models to achieve its look, it can lag quite a l
 
 ### I'm keep getting a "Resource reload failed" error
 
-This can occur in newer versions of Minecraft. To fix this, try:
-
-1. Unzip the resource pack
-2. Find the folder at `Brickcraft > assets > minecraft > shaders`
-3. Rename the folder to anything else
-4. Re-zip the resource pack and try again
+There's a few reasons this error can happen. Check out the [Fixes page](https://github.com/brickcraft-mc/brickcraft/wiki/Fixes) for steps that should help you out.
