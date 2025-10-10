@@ -4,14 +4,8 @@ The below page will list out and describe fixes for things that you may experien
 <summary><h1>Common</h1></summary>
 
 ### "Resource Reload Failed" error
-1. Unzip the pack
-2. Navigate to `assets/minecraft/shaders`
-3. Rename the `shaders` folder to anything else (such as `shaders_old`)
-4. Re-zip the pack (optional)
-5. Reload resource packs with `F3 + T` or select the unzipped version you created
-
-### Requested Atlas Size exceeded
-This can occur on certain GPUs, and may also just appear as the above error (please check your logs).  
+#### Requested Atlas Size exceeded
+This can occur on certain GPUs, and may also just appear as the above error (_**please check your logs**_).  
 There's no "fix" for it, since it's a hardware limitation, however you can work around it by reducing the size of the textures in the pack.  
 1. Go to [this webpage](https://brickcraft-mc.github.io/tools/resize.html)
 2. Drop your Brickcraft ZIP file onto the middle area
@@ -28,6 +22,13 @@ There's no "fix" for it, since it's a hardware limitation, however you can work 
 
 <details>
 <summary><h2>Version 2.6</h2></summary>
+
+### "Resource Reload Failed" error
+1. Unzip the pack
+2. Navigate to `assets/minecraft/shaders`
+3. Rename the `shaders` folder to anything else (such as `shaders_old`)
+4. Re-zip the pack (optional)
+5. Reload resource packs with `F3 + T` or select the unzipped version you created
 
 ### Black outlines on Stone on Extreme Edition 2.6:
 1. Unzip the pack
