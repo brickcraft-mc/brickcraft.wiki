@@ -18,7 +18,7 @@ There's no "fix" for it, since it's a hardware limitation, however you can work 
 -----
 
 <details open>
-<summary><h1>Version-Specific Issues</h1></summary>
+<summary><h1>Brickcraft Version-Specific Issues</h1></summary>
 
 <details>
 <summary><h2>Version 2.6</h2></summary>
@@ -48,6 +48,22 @@ There's no "fix" for it, since it's a hardware limitation, however you can work 
 | ---- | ------ | -------- |
 | `plastic05.png` | `plastic05_n.png` | `plastic05_s.png` |
 | <a href="https://raw.githubusercontent.com/brickcraft-mc/brickcraft/refs/heads/files/images/plastic05.png" target="_blank" rel="noopener noreferrer"><img width=256 src="https://raw.githubusercontent.com/brickcraft-mc/brickcraft/refs/heads/files/images/plastic05.png"></a> | <a href="https://raw.githubusercontent.com/brickcraft-mc/brickcraft/refs/heads/files/images/plastic05_n.png" target="_blank" rel="noopener noreferrer"><img width=256 src="https://raw.githubusercontent.com/brickcraft-mc/brickcraft/refs/heads/files/images/plastic05_n.png"></a> | <a href="https://raw.githubusercontent.com/brickcraft-mc/brickcraft/refs/heads/files/images/plastic05_s.png" target="_blank" rel="noopener noreferrer"><img width=256 src="https://raw.githubusercontent.com/brickcraft-mc/brickcraft/refs/heads/files/images/plastic05_s.png"></a> |
+</details>
+
+</details>
+
+-----
+
+<details open>
+<summary><h1>Minecraft Version-Specific Issues</h1></summary>
+
+<details>
+<summary><h2>Version 26.1</h2></summary>
+
+### Pack Not Appearing
+
+As of writing, the cause is yet to be determined. Probably a structure mismatch
+
 </details>
 
 </details>
