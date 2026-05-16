@@ -7,7 +7,7 @@ The below page will list out and describe fixes for things that you may experien
 #### Requested Atlas Size exceeded
 This can occur on certain GPUs, and may also just appear as the above error (_**please check your logs**_).  
 There's no "fix" for it, since it's a hardware limitation, however you can work around it by reducing the size of the textures in the pack.  
-1. Go to [this webpage](https://brickcraft-mc.github.io/tools/resize.html)
+1. Go to [this webpage](https://brickcraft-mc.github.io/tools/fix.html)
 2. Drop your Brickcraft ZIP file onto the middle area
 3. Toggle the switch on the Resize Textures section to enable it
 3a. (Optional) Adjust the scale. 50% should cover most cases, but going lower may be necessary, at the expense of quality.
@@ -66,7 +66,7 @@ There's no "fix" for it, since it's a hardware limitation, however you can work 
 
 There is a mismatch between the expected fields and the fields the resource pack provides.  
 Follow the steps below to fix it.
-1. Go to [this webpage](https://brickcraft-mc.github.io/tools/resize.html)
+1. Go to [this webpage](https://brickcraft-mc.github.io/tools/fix.html)
 2. Drop your Brickcraft ZIP file onto the middle area
 3. Toggle the switch on the Format section to enable it
 4. Click the Start Processing button below it.
