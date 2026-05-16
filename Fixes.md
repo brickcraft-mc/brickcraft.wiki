@@ -9,10 +9,12 @@ This can occur on certain GPUs, and may also just appear as the above error (_**
 There's no "fix" for it, since it's a hardware limitation, however you can work around it by reducing the size of the textures in the pack.  
 1. Go to [this webpage](https://brickcraft-mc.github.io/tools/resize.html)
 2. Drop your Brickcraft ZIP file onto the middle area
-3. Press Start Processing at the top right
-4. Wait for it to process
-5. Download the processed pack (will have `[RESIZED]` at the start of the name)
-6. Put that pack in your Resource Packs folder and select it
+3. Toggle the switch on the Resize Textures section to enable it
+3a. (Optional) Adjust the scale. 50% should cover most cases, but going lower may be necessary, at the expense of quality.
+4. Click the Start Processing button below it.
+5. Wait for it to process
+6. Download the processed pack (will have `[RESIZED]` at the start of the name)
+7. Put that pack in your Resource Packs folder and select it
 </details>
 
 -----
@@ -62,7 +64,15 @@ There's no "fix" for it, since it's a hardware limitation, however you can work 
 
 ### Pack Not Appearing
 
-As of writing, the cause is yet to be determined. Probably a structure mismatch
+There is a mismatch between the expected fields and the fields the resource pack provides.  
+Follow the steps below to fix it.
+1. Go to [this webpage](https://brickcraft-mc.github.io/tools/resize.html)
+2. Drop your Brickcraft ZIP file onto the middle area
+3. Toggle the switch on the Format section to enable it
+4. Click the Start Processing button below it.
+4. Wait for it to process
+5. Download the processed pack (will have `[FIXED]` at the start of the name)
+6. Put that pack in your Resource Packs folder and select it
 
 </details>
 
